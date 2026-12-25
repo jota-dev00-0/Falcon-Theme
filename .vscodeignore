@@ -1,0 +1,14 @@
+.vscode/**
+.git/**
+.agents/**
+.aws/**
+.codex/**
+assets/**
+scripts/**
+node_modules/**
+*.vsix
+.gitignore
+
+conforms/**
+.github/**
+README.md
